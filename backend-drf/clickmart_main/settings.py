@@ -176,5 +176,7 @@ EMAIL_HOST_PASSWORD = config('EMAIL_HOST_PASSWORD')
 
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
-    'http://192.46.213.49:5173'
+    'http://192.46.213.49:5173',
+    'http://django-clickmart.work.gd',
+    'https://django-clickmart.work.gd',
 ]
