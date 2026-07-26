@@ -596,10 +596,10 @@ Purchase a domain from any provider (GoDaddy, Namecheap, etc.).
 
 Connect Domain to Linode (DNS)
 Add the following A records in your domain DNS:
-| Type | Host | Value              |
-| ---- | ---- | ------------------ |
-| A    | @    | `<YOUR_LINODE_IP>` |
-| A    | www  | `<YOUR_LINODE_IP>` |
+| Type     | Host | Value              |
+| ----     | ---- | ------------------ |
+| A        | @    | `<YOUR_LINODE_IP>` |
+| CNAME    | www  | `<YOUR_LINODE_IP>` |
 
 Wait for DNS propagation (usually a few minutes to a few hours).
 
