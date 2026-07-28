@@ -180,3 +180,5 @@ CORS_ALLOWED_ORIGINS = [
     'http://django-clickmart.work.gd',
     'https://django-clickmart.work.gd',
 ]
+
+CSRF_TRUSTED_ORIGINS = config('CSRF_TRUSTED_ORIGINS', default='').split(',')
